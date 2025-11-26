@@ -1,0 +1,33 @@
+/* LoadingMessage Component Styles */
+
+.loading-container {
+  background-color: white;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.loading-container--simple {
+  background-color: transparent;
+  min-height: auto;
+  padding: 20px;
+}
+
+.loading-title {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.loading-container--simple .loading-title {
+  text-align: center;
+}
+
+.loading-message {
+  margin-top: 50px;
+  font-size: 18px;
+  color: #666;
+}
+
+.loading-container--simple .loading-message {
+  margin-top: 0;
+}

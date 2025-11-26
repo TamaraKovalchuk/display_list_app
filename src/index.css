@@ -1,0 +1,46 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Базовий стиль кнопки */
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Градієнтна кнопка */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #654091 100%);
+}
+
+/* Сіра кнопка */
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  margin-top: 30px;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+/* Back button container */
+.back-button-container {
+  margin-top: 20px;
+  text-align: center;
+}

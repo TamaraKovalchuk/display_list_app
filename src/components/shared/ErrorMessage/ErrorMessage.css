@@ -1,0 +1,33 @@
+/* ErrorMessage Component Styles */
+
+.error-container {
+  background-color: white;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.error-container--simple {
+  background-color: transparent;
+  min-height: auto;
+  padding: 20px;
+}
+
+.error-title {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.error-container--simple .error-title {
+  text-align: center;
+}
+
+.error-message {
+  margin-top: 50px;
+  font-size: 18px;
+  color: red;
+}
+
+.error-container--simple .error-message {
+  margin-top: 0;
+}
